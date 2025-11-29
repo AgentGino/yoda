@@ -9,21 +9,21 @@ if readme_path.exists():
     long_description = readme_path.read_text(encoding='utf-8')
 
 setup(
-    name='yoda-cli',
+    name='t-ai',
     version='0.1.0',
     description='AI-powered CLI assistant for generating shell commands and code snippets',
     long_description=long_description,
     long_description_content_type='text/markdown',
     author='Your Name',
     author_email='your.email@example.com',
-    url='https://github.com/yourusername/yoda-cli',
+    url='https://github.com/yourusername/t-ai',
     packages=find_packages(),
     install_requires=[
         # No external dependencies - uses only stdlib
     ],
     entry_points={
         'console_scripts': [
-            'yoda=yoda.cli:main',
+            't-ai=t_ai.cli:main',
         ],
     },
     classifiers=[

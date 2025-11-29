@@ -1,4 +1,4 @@
-# Yoda CLI
+# T-AI CLI
 
 AI-powered command-line assistant that generates shell commands and code snippets using natural language.
 
@@ -7,12 +7,12 @@ AI-powered command-line assistant that generates shell commands and code snippet
 ### Installation
 
 ```bash
-pip install yoda-cli
+pip install t-ai
 ```
 
 ### Setup
 
-On first run, Yoda creates `~/.yoda/config.json`. Add your API key:
+On first run, T-AI creates `~/.t-ai/config.json`. Add your API key:
 
 ```json
 {
@@ -29,7 +29,7 @@ On first run, Yoda creates `~/.yoda/config.json`. Add your API key:
 ### Usage
 
 ```bash
-yoda <mode> <your question>
+t-ai <mode> <your question>
 ```
 
 **Available modes:**
@@ -40,19 +40,19 @@ yoda <mode> <your question>
 
 ```bash
 # Shell commands
-yoda terminal list all files in current directory
-yoda terminal find files larger than 100MB
-yoda terminal compress this folder as zip
+t-ai terminal list all files in current directory
+t-ai terminal find files larger than 100MB
+t-ai terminal compress this folder as zip
 
 # Code snippets
-yoda code python function to sort a dictionary by value
-yoda code regex to validate email addresses
-yoda code fix this error: TypeError NoneType
+t-ai code python function to sort a dictionary by value
+t-ai code regex to validate email addresses
+t-ai code fix this error: TypeError NoneType
 ```
 
 ## Configuration
 
-Edit `~/.yoda/config.json` to:
+Edit `~/.t-ai/config.json` to:
 - Change API provider (OpenAI, OpenRouter, etc.)
 - Switch models
 - Add custom modes
@@ -81,7 +81,7 @@ Edit `~/.yoda/config.json` to:
 }
 ```
 
-Then use: `yoda sql create users table with email and password`
+Then use: `t-ai sql create users table with email and password`
 
 ## Requirements
 
@@ -91,8 +91,8 @@ Then use: `yoda sql create users table with email and password`
 ## Development
 
 ```bash
-git clone https://github.com/yourusername/yoda-cli.git
-cd yoda-cli
+git clone https://github.com/yourusername/t-ai.git
+cd t-ai
 pip install -e .
 ```
 

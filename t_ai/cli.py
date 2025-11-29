@@ -4,7 +4,7 @@ import json
 import os
 from pathlib import Path
 
-CONFIG_DIR = Path.home() / ".yoda"
+CONFIG_DIR = Path.home() / ".t-ai"
 CONFIG_FILE = CONFIG_DIR / "config.json"
 DEFAULT_CONFIG = {
   "ai": {
@@ -200,8 +200,8 @@ def main():
 
     # Step 3 & 4: Parse and validate command-line arguments.
     if len(sys.argv) < 3:
-        print(f"Usage: yoda <mode> <your query>", file=sys.stderr)
-        print("Example: yoda terminal list all files in the current directory", file=sys.stderr)
+        print(f"Usage: t-ai <mode> <your query>", file=sys.stderr)
+        print("Example: t-ai terminal list all files in the current directory", file=sys.stderr)
         prompts_cfg = config.get("prompts")
         if prompts_cfg and isinstance(prompts_cfg, dict):
             available_modes = ', '.join(prompts_cfg.keys())
